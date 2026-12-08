@@ -35,3 +35,5 @@ status-website:
       href: /
     - title: GitHub
       href: https://github.com/$OWNER/$REPO
+  customHeadHtml: |
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-TnDTNd82cJ0aWkxYdxfRYS6LJKOji84wY1yt5O47q3U=' 'sha256-13gn3/K/hh4gheNYOlv2m6IAISkv3Jv7ZSiwuK6xweQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://raw.githubusercontent.com https://icons.duckduckgo.com; font-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
