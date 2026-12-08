@@ -9,6 +9,20 @@ sites:
     url: https://docudwell.com
   - name: DivvyDup
     url: https://divvydup.com
+  - name: Estate Pal
+    url: https://estate-pal.com
+  - name: ScriptToggle
+    url: https://www.scripttoggle.com
+  - name: OurPreps
+    url: https://ourpreps.com
+  - name: ToDozie
+    url: https://todozie.com
+  - name: Named Executor
+    url: https://namedexecutor.com
+  - name: LumAIris
+    url: https://www.lumairis.com
+  - name: TBarTix
+    url: https://www.tbartix.com
 
 status-website:
   baseUrl: /status
